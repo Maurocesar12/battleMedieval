@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUERRA MEDIEVAL</title>
+    <link rel="stylesheet" href="src/style/style.css">
+</head>
+<body>
+    <div class="card">
+    <h2 class="title"><span class="icon">⚔️</span> Criar Herói</h2>
+    <p class="helper">Selecione o seu tipo de herói</p>
+
+    <div class="grid">
+      <!-- IMPORTANTE: placeholder=" " para acionar o estado :placeholder-shown -->
+      <div class="fg">
+        <input id="nome" type="text" placeholder=" " required />
+        <label for="nome">Nome do Herói</label>
+      </div>
+
+      <div class="fg">
+        <input id="idade" type="number" placeholder=" " min="1" required />
+        <label for="idade">Idade</label>
+      </div>
+    </div>
+
+    <div class="fg">
+      <!-- required + opção vazia para habilitar :valid no select -->
+      <select id="tipo" required>
+        <option value="" disabled selected></option>
+        <option value="guerreiro">Guerreiro</option>
+        <option value="mago">Mago</option>
+        <option value="monge">Monge</option>
+        <option value="ninja">Ninja</option>
+      </select>
+      <label for="tipo">Classe</label>
+    </div>
+
+    <button id="btnAtacar" type="button">Atacar</button>
+
+    <div id="resultado" aria-live="polite"></div>
+  </div>
+
+  <!-- Áudio de batalha (coloque seu arquivo em assets/battle.mp3) -->
+  <audio id="sfx-battle" src="assets/batalha.mp3" preload="auto"></audio>
+
+
+    <script src="src/script.js"></script>
+</body>
+</html>

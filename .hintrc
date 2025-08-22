@@ -1,0 +1,23 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "axe/forms": [
+      "default",
+      {
+        "select-name": "off"
+      }
+    ],
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "-webkit-mask",
+          "backdrop-filter",
+          "border-color: color-mix(in oklab, var(--ok) 50%, transparent)"
+        ]
+      }
+    ]
+  }
+}
